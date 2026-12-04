@@ -1,0 +1,134 @@
+{
+  "project_name": "Fase 220 - Instalações Elétricas Residenciais",
+  "brand": {
+    "name": "Fase 220",
+    "tagline": "Engenharia elétrica residencial com rigor técnico e pontualidade britânica",
+    "location": "Mogi das Cruzes, Suzano, Poá - Alto Tietê, SP",
+    "whatsapp_number": "11955550473",
+    "whatsapp_display": "(11) 95555-0473",
+    "business_hours": "Seg a Sáb: 08h às 19h",
+    "tone": "Industrial e forte, técnico, cirúrgico, sem bordas pesadas e sem clichês"
+  },
+  "design_direction": {
+    "archetype": "THE PERFORMANCE PRO / TACTICAL INDUSTRIAL",
+    "theme": "Dark technical slate background with vivid volt amber/orange kinetic accents (#F59E0B / #FF6B00 / #00F5D4 volt pulse).",
+    "border_philosophy": "CRITICAL USER REQUEST: 'Olha as bordas como que estão grossas, desse site do início ao fim. Quero bordas finas'. Use ultra-refined 1px micro-borders (border border-white/10 or border-zinc-800/80) and subtle inner glow, NEVER thick borders (no border-2, border-4 or heavy chunky brutalist borders).",
+    "hero_image_solution": "CRITICAL USER REQUEST: User hated the previous avatar/photo ('não parece eu'). Use electrician seen from behind working on electrical panel (breaker panel) - technician in focus from back, anonymous, competent, industrial aesthetic.",
+    "fonts": {
+      "display_headings": "Barlow Condensed, Oswald or Syne / Clash Display style condensed sans font for heavy technical authority (text-4xl to 6xl max)",
+      "body": "Inter or DM Sans with increased tracking for technical clarity",
+      "mono_data": "JetBrains Mono / Roboto Mono for technical specifications (NBR 5410, 220V, disjuntores, ampères)"
+    }
+  },
+  "palette": {
+    "background": "#090A0F",
+    "background_secondary": "#11131B",
+    "surface": "#161923",
+    "surface_subtle": "#1C2130",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_hover": "rgba(245, 158, 11, 0.35)",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "text_darker": "#64748B",
+    "accent_primary": "#F59E0B",
+    "accent_volt": "#FFB703",
+    "accent_electric_blue": "#38BDF8",
+    "accent_success": "#10B981"
+  },
+  "image_urls": {
+    "hero_electrician_back": {
+      "url": "https://images.unsplash.com/photo-1660330590022-9f4ff56b63f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwzfHxlbGVjdHJpY2lhbiUyMGJyZWFrZXIlMjBwYW5lbCUyMGJhY2t8ZW58MHx8fHwxNzk2MzkyNTA2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Eletricista de costas trabalhando com precisão em quadro de disjuntores de alta tensão/residencial. Atende exatamente o pedido do usuário de não exibir rosto e mostrar postura técnica de costas.",
+      "category": "hero"
+    },
+    "service_ev_charger": {
+      "url": "https://images.unsplash.com/photo-1704475447074-10f039c137dc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMHZlaGljbGUlMjBob21lJTIwY2hhcmdlciUyMHdhbGxib3h8ZW58MHx8fHwxNzk2MzkyNTEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Estação Wallbox veicular moderna instalada em parede residencial externa com cabeamento embutido.",
+      "category": "services"
+    },
+    "service_lighting": {
+      "url": "https://images.unsplash.com/photo-1680007889201-114ac772447d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBjZWlsaW5nJTIwbGlnaHRzJTIwcGVuZGFudCUyMGxpdmluZyUyMHJvb218ZW58MHx8fHwxNzk2MzkyNTEzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Instalação luminotécnica de alto padrão com perfis LED e lustres pendentes em sala moderna.",
+      "category": "services"
+    },
+    "breaker_panel_detail": {
+      "url": "https://images.unsplash.com/photo-1607631697491-61972eecf928?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxlbGVjdHJpY2lhbiUyMGJyZWFrZXIlMjBwYW5lbCUyMGJhY2t8ZW58MHx8fHwxNzk2MzkyNTA2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Quadro elétrico com cabeamento e barramento alinhado com identificação de circuitos.",
+      "category": "services"
+    }
+  },
+  "page_sections_architecture": [
+    {
+      "section_id": "header",
+      "type": "sticky_nav",
+      "description": "Crystal glass header (backdrop-blur-xl bg-[#090A0F]/80 border-b border-white/10). Brand 'FASE 220' with lightning glyph + city pill badge (Mogi • Suzano • Poá). Direct nav items: Serviços, NBR 5410, Orçamento Rápido. Primary CTA: 'Chamar no WhatsApp' with pulse dot.",
+      "test_ids": ["nav-header", "nav-logo", "nav-services-link", "nav-diferenciais-link", "nav-quote-link", "nav-cta-whatsapp"]
+    },
+    {
+      "section_id": "hero",
+      "type": "kinetic_hero",
+      "description": "Industrial Asymmetric Split. Left: Masked line-by-line kinetic headline 'ENGENHARIA ELÉTRICA RESIDENCIAL SEM GAMBIARRA.' Subheading with high APCA contrast. Live badges for 'Em conformidade com a NBR 5410' and 'Atendimento Alto Tietê'. Quick action CTAs (Solicitar Orçamento / Ver Serviços). Right: High-impact framed image of electrician seen from behind at the breaker panel with a subtle technical overlay grid and live circuit telemetry badges ('220V ESTÁVEL', 'ATERRAMENTO TT/TN-S', 'DISJUNTORES DIN').",
+      "test_ids": ["hero-section", "hero-title", "hero-cta-quote", "hero-cta-services", "hero-image-electrician", "hero-badge-nbr"]
+    },
+    {
+      "section_id": "editorial_ribbon",
+      "type": "marquee",
+      "description": "Editorial slow-drift technical ribbon: '⚡ NBR 5410 RIGOROSA // DIAGNÓSTICO TERMOGRÁFICO // QUADROS SEM GAMBIARRA // CARREGADORES VEICULARES // AMBIENTE 100% LIMPO // MOGI DAS CRUZES • SUZANO • POÁ'",
+      "test_ids": ["editorial-marquee"]
+    },
+    {
+      "section_id": "services_bento",
+      "type": "asymmetric_bento_grid",
+      "description": "Tetris-style high impact services grid with fine 1px borders (border-white/10) and subtle hover glow. 4 main services:\n1. Quadro de Distribuição & Disjuntores (Hero Bento Item: col-span-8, balanceamento de fases, DPS contra raios, DR contra choques).\n2. Carregadores Veiculares Wallbox (col-span-4: Ponto dedicado 32A/40A, cabeamento dimensionado, proteção independente).\n3. Iluminação & Lustres Pendentes (col-span-4: Fitas LED, trilhos eletrificados, pendentes de pé direito duplo com nivelamento laser).\n4. Conversão e Instalação de Tomadas 110V/220V (col-span-8: Circuitos dedicados para micro-ondas, ar-condicionado, lava e seca, cooktop por indução).",
+      "test_ids": ["services-section", "service-card-quadro", "service-card-wallbox", "service-card-luminarias", "service-card-tomadas"]
+    },
+    {
+      "section_id": "diferenciais",
+      "type": "grid_4_cards",
+      "description": "4 Technical Pillars presented with fine 1px borders and laser-clean badges:\n1. Pontualidade Britânica (Janela de chegada precisa; sem espera infinita).\n2. Rigor NBR 5410 (Dimensionamento térmico de cabos, disjuntores e aterramento real).\n3. Ambiente Impecável (Sapata descartável, aspirador e limpeza pós-obra completa).\n4. Orçamento Transparente (Sem surpresa: descritivo completo de materiais e mão de obra).",
+      "test_ids": ["diferenciais-section", "diferencial-pontualidade", "diferencial-nbr", "diferencial-limpeza", "diferencial-orcamento"]
+    },
+    {
+      "section_id": "quote_calculator",
+      "type": "whatsapp_quote_generator",
+      "description": "Interactive WhatsApp Quote Builder with real-time text message preview! User selects: 1) Cidade (Mogi das Cruzes, Suzano, Poá, Outro no Alto Tietê); 2) Serviço Principal (Quadro, Wallbox, Luminárias, Tomadas 110/220V, Manutenção Geral); 3) Bairro; 4) Detalhes do imóvel (Casa, Apto, Sobrado) ou urgência. Live terminal preview updates automatically with the formatted message that will open directly in WhatsApp web/app to wa.me/5511955550473. Include 'Copiar Mensagem' button and 'Enviar no WhatsApp' CTA.",
+      "test_ids": ["quote-form-section", "select-city", "select-service", "input-bairro", "textarea-detalhes", "quote-preview-box", "button-copy-quote", "button-submit-whatsapp"]
+    },
+    {
+      "section_id": "trust_area",
+      "type": "coverage_and_hours",
+      "description": "Direct info banner with technical tags: Horário de atendimento Seg a Sáb 08h-19h, Raio de atendimento prioritário em condomínios e residências de Mogi, Suzano e Poá. Emergency hotline tag.",
+      "test_ids": ["trust-section", "badge-hours", "badge-coverage"]
+    },
+    {
+      "section_id": "footer",
+      "type": "minimal_industrial_footer",
+      "description": "Deep obsidian background, massive technical typography 'FASE 220 / ALTO TIETÊ', copyright, regulatory compliance notice (Engenharia de Instalações em conformidade com ABNT NBR 5410:2004), direct WhatsApp call link.",
+      "test_ids": ["footer-section", "footer-brand-title", "footer-whatsapp-link"]
+    },
+    {
+      "section_id": "floating_whatsapp",
+      "type": "sticky_fab",
+      "description": "Floating WhatsApp action button for mobile and desktop with pulsing emerald radar wave, showing online status 'Disponível agora'.",
+      "test_ids": ["floating-whatsapp-btn"]
+    }
+  ],
+  "technical_and_interaction_rules": {
+    "border_rules": "STRICT: Do NOT use border-2, border-4 or heavy brutalist borders anywhere. Use 'border border-white/10' or 'border-zinc-800' with hover 'border-amber-500/40'. All containers must have generous internal padding (p-6 or p-8) so text never touches borders.",
+    "buttons": "Industrial pill or micro-radius buttons with tactile active states, glowing amber or emerald triggers. No default generic bootstrap look.",
+    "form_elements": "Custom dark styled inputs with focus:border-amber-500 focus:ring-1 focus:ring-amber-500/50, custom select and clean textareas.",
+    "whatsapp_url_generator": "Generate encoded URL: https://wa.me/5511955550473?text=...",
+    "state_management": "Controlled React state for quote builder with live character count, instantaneous preview card, copy to clipboard feedback using Sonner toast.",
+    "smooth_scroll": "Smooth scrolling between navigation anchors (#servicos, #diferenciais, #orcamento)."
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Execute in React .js / .jsx structure as configured in frontend.",
+    "Honor user request: electrician seen from behind at breaker panel (no face photo).",
+    "Honor user request: ultra fine borders (1px delicate borders, zero thick borders).",
+    "Brand name is 'Fase 220'. Location: Mogi das Cruzes, Suzano, Poá - SP.",
+    "WhatsApp phone: (11) 95555-0473 (wa.me/5511955550473).",
+    "Every key interactive element MUST have the specified data-testid attributes.",
+    "Include live message preview in the WhatsApp quote section.",
+    "Support toast notifications with Sonner for the copy quote feature."
+  ]
+}
