@@ -11,6 +11,8 @@ React only (frontend) — framer-motion + lenis. Components in src/components/si
 - Hero with masked line-by-line headline, clip reveal + 3D tilt + parallax on AI-generated electrician-from-behind image, telemetry badges
 - Slow outline marquee, services bento (7/5 + 5/7), diferenciais grid, WhatsApp quote builder with live preview + copy, giant outline footer, floating WhatsApp
 - 1px hairline borders everywhere, new logo + SVG favicon, pt-BR meta
+- (2026-12-04) SEO: title/description focados em "eletricista Mogi/Suzano/Poá", OG/Twitter, JSON-LD Electrician (telefone, cidades, horário, serviços), noscript, robots.txt, llms.txt, apple-touch-icon
+- Pending: canonical, og:url, og:image (1200x630), sitemap.xml — need production domain
 
 ## Backlog
 - P1: real job photos gallery, customer testimonials (need real ones), FAQ
