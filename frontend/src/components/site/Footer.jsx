@@ -11,7 +11,7 @@ export const Footer = () => (
       <div className="mt-12 grid sm:grid-cols-3 gap-8 items-end">
         <div className="flex items-center gap-3">
           <LogoMark className="w-10 h-10" />
-          <p className="text-sm text-zinc-300">Elétrica residencial<br />Mogi das Cruzes, Suzano e Poá (SP)</p>
+          <p className="text-sm text-zinc-300">Elétrica residencial e comercial<br />Mogi das Cruzes, Suzano e Poá (SP)</p>
         </div>
         <div className="text-sm text-zinc-300">
           <a data-testid="footer-whatsapp-link" href={waLink("Olá! Vim pelo site da Fase 220.")} target="_blank" rel="noopener noreferrer" className="link-underline text-white">WhatsApp {PHONE_DISPLAY}</a>
@@ -23,6 +23,7 @@ export const Footer = () => (
       </div>
       <p className="mt-12 pt-6 border-t border-white/[0.06] font-mono text-xs text-zinc-400">
         © {new Date().getFullYear()} Fase 220 · Instalações conforme ABNT NBR 5410
+        <span className="block mt-2 text-[10px] text-zinc-500">Imagens ilustrativas.</span>
       </p>
     </div>
   </footer>

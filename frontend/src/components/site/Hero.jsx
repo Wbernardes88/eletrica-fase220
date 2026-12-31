@@ -6,8 +6,8 @@ import { openWhatsapp, HOURS } from "@/lib/site";
 const ease = [0.16, 1, 0.3, 1];
 const lines = [
   ["Elétrica"],
-  ["residencial"],
-  ["sem ", { v: "gambiarra." }],
+  ["sem"],
+  [{ v: "gambiarra." }],
 ];
 
 const Line = ({ parts, i }) => (
@@ -23,21 +23,6 @@ const Line = ({ parts, i }) => (
       )}
     </motion.span>
   </span>
-);
-
-const Telemetry = ({ className, label, value, delay }) => (
-  <motion.div
-    initial={{ opacity: 0, y: 12 }}
-    animate={{ opacity: 1, y: 0 }}
-    transition={{ delay, duration: 0.8, ease }}
-    className={`absolute glass rounded-xl px-3.5 py-2.5 ${className}`}
-  >
-    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-400">{label}</p>
-    <p className="font-mono text-sm text-white flex items-center gap-2 mt-0.5">
-      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
-      {value}
-    </p>
-  </motion.div>
 );
 
 const HeroImage = () => {
@@ -78,8 +63,6 @@ const HeroImage = () => {
           <p className="font-mono text-[11px] text-volt text-right">{HOURS}</p>
         </div>
       </motion.div>
-      <Telemetry className="top-6 -left-3 sm:-left-8" label="Tensão" value="220V estável" delay={1.4} />
-      <Telemetry className="top-1/2 -right-3 sm:-right-6" label="Proteção" value="DR + DPS ativos" delay={1.6} />
     </div>
   );
 };
@@ -97,7 +80,7 @@ export const Hero = () => (
           className="inline-flex items-center gap-2 hairline rounded-full px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-zinc-300"
         >
           <MapPin className="w-3.5 h-3.5 text-volt" />
-          Mogi das Cruzes · Suzano · Poá
+          Residencial e comercial · Mogi · Suzano · Poá
         </motion.div>
 
         <h1 data-testid="hero-title" className="font-display uppercase font-900 leading-[0.88] tracking-[-0.01em] text-white mt-7 text-[15vw] sm:text-7xl lg:text-[7.4rem]">
@@ -110,7 +93,7 @@ export const Hero = () => (
           transition={{ delay: 0.8, duration: 0.9, ease }}
           className="mt-8 text-base md:text-lg text-zinc-300 leading-relaxed max-w-xl"
         >
-          Revisão e troca de quadro de disjuntores, iluminação moderna, tomadas 110V/220V e instalação de carregador veicular em pontos já preparados. Acabamento limpo e segurança de verdade.
+          Instalações elétricas residenciais e comerciais: dimensionamento, montagem de quadros, adequações e projetos. Execução organizada e segurança de verdade.
         </motion.p>
 
         <motion.div

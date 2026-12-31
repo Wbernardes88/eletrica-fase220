@@ -48,12 +48,15 @@ export const Quote = () => {
       <div className="spot absolute -bottom-60 right-[-200px] w-[700px] h-[700px] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16">
         <Reveal className="lg:col-span-5">
-          <SectionTag n="03">Orçamento</SectionTag>
+          <SectionTag n="04">Orçamento</SectionTag>
           <h2 className="font-display uppercase font-900 text-5xl sm:text-6xl lg:text-7xl leading-[0.9] text-white mt-6">
-            Seu orçamento em <span className="text-volt">15 segundos</span>
+            Peça seu orçamento <span className="text-volt">pelo WhatsApp</span>
           </h2>
           <p className="text-base md:text-lg text-zinc-300 mt-6 leading-relaxed max-w-md">
-            Escolha a cidade e o serviço. O WhatsApp abre com a mensagem pronta — é só enviar.
+            Escolha a cidade e o serviço e conte o que precisa. Eu respondo para entender o trabalho e combinar os próximos passos.
+          </p>
+          <p className="text-sm text-zinc-400 mt-4 leading-relaxed max-w-md">
+            Orçamento inicial pelo WhatsApp. Se for preciso visita técnica, o valor é combinado antes e descontado caso você feche o serviço.
           </p>
           <div className="mt-10 space-y-4" data-testid="trust-section">
             <p data-testid="badge-hours" className="flex items-center gap-3 text-sm text-zinc-300"><Clock className="w-4 h-4 text-volt" /> {HOURS}</p>
@@ -71,7 +74,7 @@ export const Quote = () => {
                 <input id="bairro" data-testid="input-bairro" value={form.bairro} onChange={(e) => set("bairro")(e.target.value)} placeholder="Ex.: Vila Oliveira, Centro..." className="field" />
               </Field>
               <Field label="Detalhe rápido (opcional)" htmlFor="details">
-                <input id="details" data-testid="textarea-detalhes" value={form.details} onChange={(e) => set("details")(e.target.value)} placeholder="Ex.: Instalar 3 pendentes e 2 tomadas" className="field" />
+                <input id="details" data-testid="textarea-detalhes" value={form.details} onChange={(e) => set("details")(e.target.value)} placeholder="Ex.: Montar um quadro e instalar 2 tomadas" className="field" />
               </Field>
             </div>
 

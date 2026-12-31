@@ -5,8 +5,8 @@ import { openWhatsapp } from "@/lib/site";
 
 const links = [
   ["#servicos", "Serviços", "nav-services-link"],
-  ["#carregador", "Carregador", "nav-charger-link"],
   ["#diferenciais", "Diferenciais", "nav-diferenciais-link"],
+  ["#sobre", "Quem faz", "nav-about-link"],
   ["#orcamento", "Orçamento", "nav-quote-link"],
 ];
 

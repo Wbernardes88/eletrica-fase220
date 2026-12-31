@@ -4,11 +4,11 @@ export const PHONE_DISPLAY = "(11) 95555-0473";
 export const HOURS = "Seg a Sáb • 08h às 19h";
 export const CITIES = ["Mogi das Cruzes", "Suzano", "Poá", "Outra cidade do Alto Tietê"];
 export const SERVICES = [
-  "Quadro de Disjuntores",
-  "Iluminação e Lustres",
-  "Tomadas e Pontos 110V/220V",
-  "Carregador Veicular (ponto já preparado)",
-  "Outro serviço elétrico residencial",
+  "Quadro de distribuição (QDC)",
+  "Instalações e adequações",
+  "Iluminação",
+  "Projeto elétrico",
+  "Outro serviço elétrico",
 ];
 
 export const waLink = (text) =>
@@ -21,6 +21,6 @@ export const buildMessage = ({ city, service, bairro, details }) => {
   return msg;
 };
 
-export const openWhatsapp = (service = "Orçamento elétrico residencial") => {
+export const openWhatsapp = (service = "Serviço elétrico") => {
   window.open(waLink(`Olá! Vim pelo site da Fase 220 e gostaria de um orçamento para: ${service}.`), "_blank", "noopener");
 };

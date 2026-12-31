@@ -1,4 +1,4 @@
-import { ArrowUpRight, Cpu, Lightbulb, PlugZap, BatteryCharging, CheckCircle2, Info } from "lucide-react";
+import { ArrowUpRight, Cpu, Lightbulb, PlugZap, DraftingCompass } from "lucide-react";
 import { Reveal, SectionTag } from "./Reveal";
 import { openWhatsapp } from "@/lib/site";
 
@@ -32,12 +32,6 @@ const Card = ({ id, testId, img, alt, icon: Icon, tag, title, text, service, cla
   </Reveal>
 );
 
-const evList = [
-  [CheckCircle2, "text-emerald-400", "Conferência do disjuntor, bitola do cabo e proteções (DR/DPS)"],
-  [CheckCircle2, "text-emerald-400", "Fixação e ligação limpa do Wallbox ou tomada industrial"],
-  [Info, "text-volt", "Necessário que o ponto já esteja disponível na vaga"],
-];
-
 export const Services = () => (
   <section id="servicos" data-testid="services-section" className="relative py-24 sm:py-32">
     <div className="max-w-7xl mx-auto px-5 sm:px-8">
@@ -50,7 +44,7 @@ export const Services = () => (
         </Reveal>
         <Reveal delay={0.1} className="lg:col-span-5">
           <p className="text-base md:text-lg text-zinc-300 leading-relaxed">
-            Atendimento focado em casas e apartamentos, com ferramentas adequadas, diagnóstico claro e execução sem improvisos.
+            Atendimento para casas, apartamentos e comércios, com ferramentas adequadas, diagnóstico claro e execução sem improvisos.
           </p>
         </Reveal>
       </div>
@@ -63,31 +57,22 @@ export const Services = () => (
           alt="Quadro de disjuntores organizado"
           icon={Cpu}
           tag="Segurança elétrica"
-          title="Revisão e troca de quadro de disjuntores"
-          text="Substituição de disjuntores antigos, organização de cabos, identificação de circuitos, instalação de DR e DPS e correção de quedas de energia."
-          service="Quadro de Disjuntores"
+          title="Quadros de distribuição (QDC)"
+          text="Montagem do zero e reforma: organização de cabos, identificação de circuitos e proteções DR e DPS."
+          service="Quadro de distribuição (QDC)"
         />
         <Card
-          id="carregador"
           className="lg:col-span-5"
-          testId="service-card-wallbox"
-          img="/img/wallbox.jpg"
-          alt="Carregador veicular wallbox instalado em garagem"
-          icon={BatteryCharging}
-          tag="Ponto já preparado"
-          title="Carregador de carro elétrico"
-          text="Wallbox ou tomada dedicada para vagas de condomínio ou residências que já possuem ponto elétrico e disjuntor preparados até a vaga."
-          service="Carregador Veicular (ponto já preparado)"
+          testId="service-card-tomadas"
+          img="/img/tomada.jpg"
+          alt="Tomada dupla padrão brasileiro"
+          icon={PlugZap}
+          tag="110V e 220V"
+          title="Instalações e adequações"
+          text="Novos circuitos, tomadas e pontos dedicados para forno, cooktop, chuveiro e equipamentos, em casas e comércios."
+          service="Instalações e adequações"
           delay={0.08}
-        >
-          <ul className="mt-5 space-y-2.5">
-            {evList.map(([I, c, t]) => (
-              <li key={t} className="flex items-start gap-2.5 text-sm text-zinc-300">
-                <I className={`w-4 h-4 shrink-0 mt-0.5 ${c}`} /> {t}
-              </li>
-            ))}
-          </ul>
-        </Card>
+        />
         <Card
           className="lg:col-span-5"
           testId="service-card-luminarias"
@@ -95,20 +80,20 @@ export const Services = () => (
           alt="Sala com pendente linear e spots embutidos"
           icon={Lightbulb}
           tag="Acabamento fino"
-          title="Luminárias e lustres"
-          text="Fixação segura e ligação de lustres, pendentes, plafons, spots embutidos no gesso e interruptores paralelos/intermediários sem danificar o teto."
+          title="Iluminação"
+          text="Fixação segura e ligação de lustres, pendentes, plafons, spots embutidos no gesso e interruptores paralelos/intermediários com cuidado no acabamento."
           service="Iluminação e Lustres"
         />
         <Card
           className="lg:col-span-7"
-          testId="service-card-tomadas"
-          img="/img/tomada.jpg"
-          alt="Tomada dupla padrão brasileiro bem acabada"
-          icon={PlugZap}
-          tag="110V e 220V"
-          title="Tomadas e pontos dedicados 110V / 220V"
-          text="Troca de tomadas antigas para o padrão 3 pinos (NBR 14136), novos pontos de força para forno elétrico, cooktop, chuveiro e eletrodomésticos."
-          service="Tomadas e Pontos 110V/220V"
+          testId="service-card-projetos"
+          img="/img/projeto.svg"
+          alt="Ilustração de planta baixa com pontos elétricos"
+          icon={DraftingCompass}
+          tag="Revit / AutoCAD"
+          title="Projetos elétricos"
+          text="Dimensionamento de circuitos e desenho do projeto para obras, reformas e parceria com arquitetos."
+          service="Projeto elétrico"
           delay={0.08}
         />
       </div>

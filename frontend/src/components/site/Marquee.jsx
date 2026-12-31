@@ -5,7 +5,7 @@ const items = [
   "Norma NBR 5410",
   "Iluminação de acabamento fino",
   "Tomadas 110V / 220V",
-  "Carregador veicular",
+  "Projetos elétricos",
   "Ambiente 100% limpo",
   "Mogi das Cruzes · Suzano · Poá",
 ];
