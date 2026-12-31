@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+<rect width="800" height="450" fill="#101418"/>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<g fill="none" stroke="#c9d1d9" stroke-width="5"><path d="M120 60H690V380H120Z"/><path d="M400 60V180M400 250V380M400 215H560M620 215H690"/></g>
+<g fill="none" stroke="#FFB703" stroke-width="2.5" stroke-dasharray="9 7"><path d="M145 340C170 200 220 140 260 140S350 200 390 215"/><path d="M145 340C260 380 420 300 545 300"/><path d="M145 340C300 330 480 80 545 135"/></g>
+<g stroke="#FFB703" stroke-width="3" fill="#101418"><circle cx="260" cy="140" r="18"/><circle cx="545" cy="135" r="18"/><circle cx="545" cy="300" r="18"/><path d="M247 127l26 26m0-26-26 26M532 122l26 26m0-26-26 26M532 287l26 26m0-26-26 26"/></g>
+<g fill="#FFB703"><rect x="128" y="318" width="34" height="46"/><path d="M390 330l-22 12 22 12zM668 110l-22 12 22 12zM130 100l22 12-22 12zM670 330l-22 12 22 12z"/></g>
+</svg>
